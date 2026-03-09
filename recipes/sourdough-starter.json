@@ -1,0 +1,59 @@
+{
+  "name": "Sourdough Starter",
+  "description": "Create your own wild yeast sourdough starter from scratch. This living culture of flour and water captures wild yeast and beneficial bacteria to leaven bread naturally.",
+  "type": "sourdough",
+  "difficulty": "beginner",
+  "duration": "7-14 days",
+  "ingredients": [
+    { "name": "All-purpose flour", "quantity": 500, "unit": "g", "notes": "Unbleached preferred" },
+    { "name": "Whole wheat flour", "quantity": 100, "unit": "g", "notes": "For initial feeding" },
+    { "name": "Water", "quantity": 600, "unit": "ml", "notes": "Filtered, room temperature" }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Initial Mix",
+      "description": "Mix 50g whole wheat flour with 50ml water in a clean jar. Stir until smooth. Cover loosely and let sit at room temperature (21-24°C).",
+      "durationMinutes": 10,
+      "dayOffset": 0,
+      "idealTempMin": 21,
+      "idealTempMax": 24
+    },
+    {
+      "stepNumber": 2,
+      "title": "Day 2 - First Check",
+      "description": "Check for small bubbles on the surface. Discard half the starter, then add 50g all-purpose flour and 50ml water. Mix well.",
+      "durationMinutes": 10,
+      "dayOffset": 1,
+      "idealTempMin": 21,
+      "idealTempMax": 24
+    },
+    {
+      "stepNumber": 3,
+      "title": "Day 3 - Continue Feeding",
+      "description": "You should see more bubbles and a slightly sour smell. Discard half, feed with 50g flour and 50ml water.",
+      "durationMinutes": 10,
+      "dayOffset": 2,
+      "idealTempMin": 21,
+      "idealTempMax": 24
+    },
+    {
+      "stepNumber": 4,
+      "title": "Day 4-5 - Activity Increase",
+      "description": "The starter should be rising noticeably. Continue daily discard-and-feed routine. Switch to all-purpose flour for feedings.",
+      "durationMinutes": 10,
+      "dayOffset": 4,
+      "idealTempMin": 21,
+      "idealTempMax": 24
+    },
+    {
+      "stepNumber": 5,
+      "title": "Day 7 - Float Test",
+      "description": "Your starter should double in size within 4-6 hours of feeding. Perform the float test: drop a spoonful into water. If it floats, it's ready to use!",
+      "durationMinutes": 15,
+      "dayOffset": 7,
+      "idealTempMin": 21,
+      "idealTempMax": 24
+    }
+  ]
+}

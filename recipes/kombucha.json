@@ -1,0 +1,70 @@
+{
+  "name": "Kombucha",
+  "description": "A fizzy, tangy fermented tea drink made with a SCOBY (Symbiotic Culture of Bacteria and Yeast). Naturally carbonated and full of probiotics.",
+  "type": "kombucha",
+  "difficulty": "beginner",
+  "duration": "7-14 days",
+  "ingredients": [
+    { "name": "Water", "quantity": 3.5, "unit": "L", "notes": "Filtered" },
+    { "name": "Black tea bags", "quantity": 8, "unit": "bags", "notes": "Or 15g loose leaf" },
+    { "name": "White sugar", "quantity": 200, "unit": "g" },
+    { "name": "SCOBY", "quantity": 1, "unit": "piece", "notes": "With 250ml starter liquid" },
+    { "name": "Starter liquid", "quantity": 250, "unit": "ml", "notes": "From previous batch or store-bought raw kombucha" }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Brew Sweet Tea",
+      "description": "Boil 1L of water. Remove from heat, add tea bags and sugar. Steep for 10-15 minutes. Remove tea bags and add remaining 2.5L cold water. Cool to room temperature.",
+      "durationMinutes": 30,
+      "dayOffset": 0,
+      "idealTempMin": 20,
+      "idealTempMax": 30
+    },
+    {
+      "stepNumber": 2,
+      "title": "Add SCOBY",
+      "description": "Pour cooled sweet tea into a large glass jar. Add starter liquid and gently place SCOBY on top. Cover with a cloth secured with a rubber band — never seal airtight.",
+      "durationMinutes": 10,
+      "dayOffset": 0,
+      "idealTempMin": 22,
+      "idealTempMax": 28
+    },
+    {
+      "stepNumber": 3,
+      "title": "First Fermentation",
+      "description": "Place jar in a warm spot away from direct sunlight. Let ferment undisturbed for 7-14 days. A new SCOBY will form on top. Start tasting after day 5.",
+      "durationMinutes": 5,
+      "dayOffset": 5,
+      "idealTempMin": 22,
+      "idealTempMax": 28
+    },
+    {
+      "stepNumber": 4,
+      "title": "Taste Test",
+      "description": "Use a straw to taste below the SCOBY. It should be slightly sweet and tangy. More time = more tart, less sweet. When balanced to your liking, it's ready.",
+      "durationMinutes": 5,
+      "dayOffset": 7,
+      "idealTempMin": 22,
+      "idealTempMax": 28
+    },
+    {
+      "stepNumber": 5,
+      "title": "Bottle (Optional 2F)",
+      "description": "Remove SCOBY and reserve 250ml as starter for next batch. Optionally add fruit juice or fruit pieces to bottles for flavoring. Seal tightly and let sit 2-3 days for carbonation.",
+      "durationMinutes": 30,
+      "dayOffset": 10,
+      "idealTempMin": 20,
+      "idealTempMax": 25
+    },
+    {
+      "stepNumber": 6,
+      "title": "Refrigerate",
+      "description": "Move bottles to refrigerator. Open carefully — pressure builds! Kombucha will keep refrigerated for several weeks.",
+      "durationMinutes": 5,
+      "dayOffset": 13,
+      "idealTempMin": 2,
+      "idealTempMax": 4
+    }
+  ]
+}

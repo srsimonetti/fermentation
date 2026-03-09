@@ -1,0 +1,72 @@
+{
+  "name": "Classic Sauerkraut",
+  "description": "Simple lacto-fermented cabbage using just salt. One of the easiest fermentation projects — perfect for beginners. Crunchy, tangy, and full of beneficial bacteria.",
+  "type": "sauerkraut",
+  "difficulty": "beginner",
+  "duration": "14-30 days",
+  "ingredients": [
+    { "name": "Green cabbage", "quantity": 1, "unit": "head", "notes": "About 900g" },
+    { "name": "Sea salt", "quantity": 18, "unit": "g", "notes": "2% of cabbage weight, non-iodized" }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Prepare Cabbage",
+      "description": "Remove outer leaves (save one). Quarter and core the cabbage. Slice thinly and evenly — about 3mm thick. Place in a large bowl.",
+      "durationMinutes": 15,
+      "dayOffset": 0
+    },
+    {
+      "stepNumber": 2,
+      "title": "Salt and Massage",
+      "description": "Sprinkle salt over cabbage. Massage firmly for 5-10 minutes until cabbage releases liquid and becomes limp. You should have enough brine to submerge the cabbage.",
+      "durationMinutes": 15,
+      "dayOffset": 0
+    },
+    {
+      "stepNumber": 3,
+      "title": "Pack the Jar",
+      "description": "Pack salted cabbage into a clean jar, pressing down firmly after each handful. Pour any remaining brine on top. Cabbage must be submerged below the brine. Use a saved leaf as a cover.",
+      "durationMinutes": 10,
+      "dayOffset": 0,
+      "idealTempMin": 18,
+      "idealTempMax": 22
+    },
+    {
+      "stepNumber": 4,
+      "title": "Weight and Cover",
+      "description": "Place a weight on top to keep cabbage submerged (a smaller jar filled with water works). Cover loosely with a cloth or use an airlock lid. Place on a plate to catch overflow.",
+      "durationMinutes": 5,
+      "dayOffset": 0,
+      "idealTempMin": 18,
+      "idealTempMax": 22
+    },
+    {
+      "stepNumber": 5,
+      "title": "Check Daily (Week 1)",
+      "description": "Check daily for the first week. Press cabbage down if it rises above brine. You'll see bubbles — this is normal fermentation activity. Skim any scum from the surface.",
+      "durationMinutes": 5,
+      "dayOffset": 1,
+      "idealTempMin": 18,
+      "idealTempMax": 22
+    },
+    {
+      "stepNumber": 6,
+      "title": "Taste Test (Day 7)",
+      "description": "Start tasting after 7 days. Sauerkraut should be tangy and slightly crunchy. If you want more sourness, let it ferment longer.",
+      "durationMinutes": 5,
+      "dayOffset": 7,
+      "idealTempMin": 18,
+      "idealTempMax": 22
+    },
+    {
+      "stepNumber": 7,
+      "title": "Refrigerate When Ready",
+      "description": "When sauerkraut reaches desired flavor (typically 14-30 days), seal and refrigerate. It will keep for months in the fridge.",
+      "durationMinutes": 5,
+      "dayOffset": 14,
+      "idealTempMin": 2,
+      "idealTempMax": 4
+    }
+  ]
+}
