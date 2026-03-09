@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "*",
+      "WebSearch",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(rm:*)",
+      "Bash(cp:*)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)",
+      "Bash(npm ls:*)",
+      "Bash(npx shadcn@latest:*)",
+      "Bash(*)"
+    ]
+  }
+}
